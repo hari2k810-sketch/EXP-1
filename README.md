@@ -1,4 +1,9 @@
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
+
+| **Name:** | HARIHARAN T| **Reg. No.:** |26009013 |
+|---|---|---|---|
+| **Date:** |5-12-2026 | **Batch / Section:** |26ODJ121|
+
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
 b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
