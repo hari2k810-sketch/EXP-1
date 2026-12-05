@@ -1,4 +1,4 @@
-# EXP-1
+<img width="927" height="780" alt="CIRCUIT EXPERIMENT 1 2" src="https://github.com/user-attachments/assets/1e7a0048-58f1-4024-aa8c-47da8583623c" /># EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
@@ -45,30 +45,44 @@ CIRCUIT DIAGRAM:
 
 a.   KVL:
  
+<img width="986" height="836" alt="CIRCUIT EXPERIMENT 1 1" src="https://github.com/user-attachments/assets/88ec251c-4cee-41e5-971e-34e73b9e2e8c" />
+
 
 
 b.  KCL:
- 
+ <img width="927" height="780" alt="CIRCUIT EXPERIMENT 1 2" src="https://github.com/user-attachments/assets/3cbefe6c-280f-43ca-9641-fa49d57d37f9" />
+
 
 Calculation:
 
 a.   KVL:
  
+<img width="850" height="475" alt="KVL1" src="https://github.com/user-attachments/assets/9d668641-d8a2-483d-82a3-a7e45e25567e" />
+<img width="902" height="415" alt="KVL2" src="https://github.com/user-attachments/assets/803f966e-1341-46a1-9a59-e3b27795e724" />
+
 
 
 b.  KCL:
 
+<img width="747" height="400" alt="KCL 1" src="https://github.com/user-attachments/assets/2ae43c24-cc8c-428c-a9df-9de9ae1ecf1f" />
 
+<img width="952" height="772" alt="KCL 2" src="https://github.com/user-attachments/assets/376bcecb-d4a9-40f9-a58a-7b89eefe54c3" />
 
 
 Tabulation:
 
 a.   KVL:
  
+<img width="972" height="452" alt="TAB EXPERIMENT 1 1" src="https://github.com/user-attachments/assets/25433e09-d34c-4b82-bd4e-538eecda7d57" />
 
 
 b.  KCL:
+<img width="970" height="476" alt="TAB EXPERIMENT 1 2" src="https://github.com/user-attachments/assets/037e6232-0b1d-41bb-81b3-512813b4e15d" />
 
+OUTPUT:
+
+<img width="943" height="530" alt="EXPERIMENT 1" src="https://github.com/user-attachments/assets/955f3bb4-6152-46a8-ad70-754b14294949" />
+<img width="1177" height="696" alt="EXPERIMENT 1 2" src="https://github.com/user-attachments/assets/e9b95a8b-a3f6-435b-ad0b-68eb8c7b5b16" />
 
 
 RESULT:
