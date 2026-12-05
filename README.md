@@ -1,4 +1,3 @@
-<img width="927" height="780" alt="CIRCUIT EXPERIMENT 1 2" src="https://github.com/user-attachments/assets/1e7a0048-58f1-4024-aa8c-47da8583623c" /># EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
